@@ -1,0 +1,15 @@
+
+
+
+class Demo:
+    x = 10
+    def __init__(self):
+        print("Constructor")
+
+obj1 = Demo()
+obj2 = Demo()
+print(obj1.x)
+print(obj2.x)
+Demo.x = 50
+print(obj1.x)
+print(obj2.x)
