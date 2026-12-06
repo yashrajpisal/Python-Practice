@@ -1,0 +1,5 @@
+
+
+x = "Krishna"
+y = 10
+print(x + y)

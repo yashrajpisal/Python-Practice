@@ -1,0 +1,14 @@
+
+
+print("Start code")
+
+def voting(age):
+    if age < 18:
+        print("Not eligible for voting")
+    else:
+        print("Eligible")
+
+age = int(input("Enter your age : "))
+
+voting(age)
+print("End code")
