@@ -1,0 +1,12 @@
+
+
+"""
+Accessing list:
+    - indexing
+    - slicing
+"""
+
+listObj = [10,"Kanha",10.5,True]
+print(listObj[0])
+print(listObj[3])
+print(listObj[4])
