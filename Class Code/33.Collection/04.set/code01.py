@@ -1,0 +1,4 @@
+
+
+setObj = {10,20,30,10,20}
+print(setObj)
